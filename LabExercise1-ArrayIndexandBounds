@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int list[5] = {10,15,20,25,30};  
+    int index;
+    cout<<"Enter an index 0 to 4  ";
+    cin>>index;
+    
+    if (index >= 0 && index < 5) {
+        cout<< "list["<< index <<"] = "<<list[index]<<endl;
+    } else {
+        cout<< "Error: Index"<<index <<"are out of bound"<<endl;
+    }
+    
+    return 0;
+}
